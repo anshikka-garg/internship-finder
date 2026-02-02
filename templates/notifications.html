@@ -1,0 +1,15 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h2>🔔 Notifications</h2>
+
+{% if notes %}
+    {% for n in notes %}
+        <div class="card">
+            {{ n[1] }}
+        </div>
+    {% endfor %}
+{% else %}
+    <p>No notifications yet</p>
+{% endif %}
+
+<a href="/dashboard" class="btn">Back</a>

@@ -1,0 +1,10 @@
+<h2>External College Notifications</h2>
+
+{% for n in notices %}
+<div style="border:1px solid #ccc; padding:10px; margin:10px;">
+    <b>{{ n.title }}</b><br>
+    <small>{{ n.source }} | {{ n.date }}</small>
+</div>
+{% endfor %}
+
+<a href="/dashboard">Back</a>

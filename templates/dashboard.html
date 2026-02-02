@@ -1,0 +1,28 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="navbar">
+    <div><b>Internship Finder</b></div>
+    <div>
+        <a href="/my-applications">My Applications</a>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<div class="container">
+    <h2 style="margin-bottom:20px;">Available Internships</h2>
+
+    <div class="cards">
+        {% for i in internships %}
+        <div class="card">
+            <h3>{{ i[1] }}</h3>
+            <p>{{ i[2] }}</p>
+
+            {% if i[3] %}
+                <span class="applied">Applied</span>
+            {% else %}
+                <a class="btn" href="/apply/{{ i[0] }}">Apply</a>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+</div>

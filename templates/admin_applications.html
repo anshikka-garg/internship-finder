@@ -1,0 +1,27 @@
+<h2>Admin – Applications</h2>
+
+<table>
+<tr>
+    <th>User</th>
+    <th>Internship</th>
+    <th>Status</th>
+</tr>
+
+{% for a in apps %}
+<tr>
+    <td>{{ a[1] }}</td>
+    <td>{{ a[2] }}</td>
+    <td>
+        <form method="post" action="/update-status">
+            <input type="hidden" name="app_id" value="{{ a[0] }}">
+            <select name="status">
+                <option {{ 'selected' if a[3]=='Applied' }}>Applied</option>
+                <option {{ 'selected' if a[3]=='Shortlisted' }}>Shortlisted</option>
+                <option {{ 'selected' if a[3]=='Rejected' }}>Rejected</option>
+            </select>
+            <button>Update</button>
+        </form>
+    </td>
+</tr>
+{% endfor %}
+</table>

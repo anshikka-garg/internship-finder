@@ -1,0 +1,5 @@
+Flask
+Flask-Mail
+requests
+feedparser
+beautifulsoup4

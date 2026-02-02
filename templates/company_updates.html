@@ -1,0 +1,21 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="navbar">
+  <div><b>Internship Finder</b></div>
+  <div>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/logout">Logout</a>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Company Internship Pages</h2>
+
+  {% for c in companies %}
+    <div class="card">
+      <h3>{{ c.name }}</h3>
+      <p>Status: <b>{{ c.status }}</b></p>
+      <a class="btn" href="{{ c.link }}" target="_blank">Open Careers Page</a>
+    </div>
+  {% endfor %}
+</div>

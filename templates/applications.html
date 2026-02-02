@@ -1,0 +1,16 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h2 style="text-align:center;">My Applications</h2>
+
+<div class="cards">
+{% for a in apps %}
+<div class="card">
+    <h3>{{ a[0] }}</h3>
+    <p>Status:
+        <span class="status {{ a[1]|lower }}">{{ a[1] }}</span>
+    </p>
+</div>
+{% endfor %}
+</div>
+
+<a href="/dashboard" class="btn">⬅ Back</a>

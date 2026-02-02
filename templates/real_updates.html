@@ -1,0 +1,21 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="navbar">
+  <div><b>Internship Finder</b></div>
+  <div>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/logout">Logout</a>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Real-World Internship Updates</h2>
+
+  {% for u in updates %}
+    <div class="card">
+      <h3>{{ u.title }}</h3>
+      <small>{{ u.published }}</small><br>
+      <a class="btn" href="{{ u.link }}" target="_blank">View Source</a>
+    </div>
+  {% endfor %}
+</div>
